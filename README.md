@@ -6,7 +6,7 @@ This repository holds the public releases only. The code is developed elsewhere.
 
 ## Download
 
-Downloads are on the [Releases page](https://github.com/FioraXena/PaperMarioAccess/releases). There is no public build yet: the first one will be Version 1.
+Version 1 is on the [Releases page](https://github.com/FioraXena/PaperMarioAccess/releases): download Paper Mario Access.zip. The README inside explains the installation and the keys.
 
 You need your own copy of the game and BizHawk. No ROM or emulator is included.
 
@@ -16,7 +16,7 @@ The mod's page, keys and changelog are on the DaniAccess site: https://fioraxena
 
 ## Bug reports
 
-Please open an issue on the [Issues page](https://github.com/FioraXena/PaperMarioAccess/issues). Say which version you have, where you were in the game, what you did, and what the mod said.
+Please open an issue on the [Issues page](https://github.com/FioraXena/PaperMarioAccess/issues). Say which version you have, where you were in the game, what you did, and what the mod said. The report key, ` (left of 1), notes most of this for you.
 
 ## Credits
 
