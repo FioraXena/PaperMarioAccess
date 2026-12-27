@@ -6,7 +6,7 @@ This repository holds the public releases only. The code is developed elsewhere.
 
 ## Download
 
-Version 1 is on the [Releases page](https://github.com/FioraXena/PaperMarioAccess/releases): download Paper Mario Access.zip. The README inside explains the installation and the keys.
+Version 1.01 is on the [Releases page](https://github.com/FioraXena/PaperMarioAccess/releases): download Paper Mario Access.zip. The README inside explains the installation and the keys. Already have it? Run Update DaniAccess Mods.exe, also there, in your Paper Mario Access folder: your saves and settings stay.
 
 You need your own copy of the game and BizHawk. No ROM or emulator is included.
 
